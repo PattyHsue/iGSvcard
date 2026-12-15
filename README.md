@@ -13,8 +13,10 @@
 | 📄 **Design A — Classic** | 經典金線版（Senior Marketing Manager） | [index.html](https://pattyhsue.github.io/iGSvcard/) |
 | ✨ **Design C — Premium** | 流星鑽石動態版（Senior Marketing Manager） | [index_design_c.html](https://pattyhsue.github.io/iGSvcard/index_design_c.html) |
 | 🌟 **Design C — PM Edition** | 流星鑽石動態版（Project Manager） | [index_design_c_pm.html](https://pattyhsue.github.io/iGSvcard/index_design_c_pm.html) |
+| 🌟 **Design C — SPM Edition** | 流星鑽石動態版（資深專案經理 / AI 數位教育顧問） | [index_design_c_spm.html](https://pattyhsue.github.io/iGSvcard/index_design_c_spm.html) |
 | 📥 **vCard File (SMM)** | 聯絡資料下載（Senior Marketing Manager） | [PatriciaHsue_iGrowth.vcf](https://pattyhsue.github.io/iGSvcard/PatriciaHsue_iGrowth.vcf) |
 | 📥 **vCard File (PM)** | 聯絡資料下載（Project Manager） | [PatriciaHsue_PM.vcf](https://pattyhsue.github.io/iGSvcard/PatriciaHsue_PM.vcf) |
+| 📥 **vCard File (SPM)** | 聯絡資料下載（資深專案經理 / AI 數位教育顧問） | [PatriciaHsue_SPM.vcf](https://pattyhsue.github.io/iGSvcard/PatriciaHsue_SPM.vcf) |
 
 ---
 
@@ -64,8 +66,10 @@ igrowth_vcard/
 ├── index.html                 # 📄 Design A — Classic gold line (SMM)
 ├── index_design_c.html        # ✨ Design C — Shooting star + diamond (SMM)
 ├── index_design_c_pm.html     # 🌟 Design C — Shooting star + diamond (Project Manager)
+├── index_design_c_spm.html    # 🌟 Design C — Shooting star + diamond (資深專案經理 / AI 數位教育顧問)
 ├── PatriciaHsue_iGrowth.vcf   # 📥 vCard contact file (SMM)
 ├── PatriciaHsue_PM.vcf        # 📥 vCard contact file (Project Manager)
+├── PatriciaHsue_SPM.vcf       # 📥 vCard contact file (資深專案經理 / AI 數位教育顧問)
 └── igs_logo.jpg               # Company logo
 ```
 
@@ -86,6 +90,7 @@ igrowth_vcard/
 | Date | Update |
 |------|--------|
 | 2026-11-12 | Add `index_design_c_pm.html` & `PatriciaHsue_PM.vcf` (Project Manager edition) and update `menu.html` selector |
+| 2026-12-15 | Add `index_design_c_spm.html` & `PatriciaHsue_SPM.vcf` (資深專案經理 / AI 數位教育顧問 edition) and update `menu.html` selector (4 designs) |
 | 2026-06-06 | Design C: Optimal aerodynamic teardrop ratio redesign (1:2:4 scaling) |
 | 2026-06-06 | Clean up repository: delete draft files (design_a, design_b, proposals) |
 | 2026-06-06 | Design A: Swap title and gold line order for design consistency |
